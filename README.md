@@ -4,10 +4,7 @@ Watch YouTube videos together in sync with friends: create a room, share the
 code, and everyone's play/pause/seek/video stays in sync. The host controls
 who else can control playback.
 
-Built with **Spring Boot** (backend) + **React** (frontend) instead of the
-suggested Node/Express stack.
-
-Live URL: _add your deployed link here after you deploy it_
+Built with **Spring Boot** (backend) + **React** (frontend)
 
 ## Tech stack
 
