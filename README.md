@@ -86,28 +86,6 @@ The Host role is only ever assigned automatically (whoever joins an empty
 room first). If the Host leaves, the next participant in line automatically
 becomes Host so the room never gets stuck without one.
 
-## Deploying
-
-The two apps deploy independently:
-
-- **Backend** → Render or Railway (they both support long-lived WebSocket
-  connections). Build command: `mvn clean package`, start command:
-  `java -jar target/watchparty-backend-1.0.0.jar`. Set the
-  `app.cors.allowed-origins` property (or an env var override) to your
-  deployed frontend URL.
-- **Frontend** → Vercel, Netlify, or Render static site. Build command:
-  `npm run build`, output directory: `dist`. Set `VITE_API_BASE` to your
-  deployed backend URL.
-
-After deploying both, update the "Live URL" line at the top of this file.
-
-## Known trade-offs (MVP scope)
-
-- Rooms are stored in memory, so they disappear if the backend restarts —
-  fine for a demo, would need a database (Postgres/Mongo) for persistence.
-- No login/auth — anyone with the room code can join as a Participant.
-- No horizontal scaling (Redis pub/sub etc.) — one backend instance handles
-  all rooms, which is enough for a small watch party but wouldn't scale to
-  1000+ concurrent users without the bonus items from the spec.
+the bonus items from the spec.
 
 Note : I also Take Help of Ai for Faster Development
