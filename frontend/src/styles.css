@@ -1,0 +1,286 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background: #14151a;
+  color: #eaeaf0;
+}
+
+.page {
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.page.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.card {
+  background: #1f2128;
+  border: 1px solid #2c2f3a;
+  border-radius: 12px;
+  padding: 32px;
+  width: 360px;
+}
+
+.card h1 {
+  margin: 0 0 4px;
+  font-size: 26px;
+}
+
+.subtitle {
+  color: #9a9db0;
+  margin-bottom: 24px;
+  font-size: 14px;
+}
+
+.field {
+  display: block;
+  margin-bottom: 16px;
+}
+
+.field span {
+  display: block;
+  font-size: 13px;
+  color: #9a9db0;
+  margin-bottom: 6px;
+}
+
+.field input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #2c2f3a;
+  background: #14151a;
+  color: #eaeaf0;
+  font-size: 14px;
+}
+
+.btn {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 4px;
+}
+
+.btn.primary {
+  background: #ff4d5e;
+  color: white;
+}
+
+.btn.secondary {
+  background: #2c2f3a;
+  color: #eaeaf0;
+}
+
+.btn.small {
+  width: auto;
+  padding: 8px 12px;
+  background: #2c2f3a;
+  color: #eaeaf0;
+}
+
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.divider {
+  text-align: center;
+  color: #6c6f80;
+  margin: 16px 0;
+  font-size: 12px;
+}
+
+.error {
+  color: #ff6b6b;
+  font-size: 13px;
+  margin-top: 12px;
+}
+
+.room-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.room-header h2 {
+  margin: 0 0 4px;
+}
+
+.status {
+  font-size: 12px;
+}
+
+.status.online {
+  color: #6ee7a0;
+}
+
+.status.offline {
+  color: #ffb86b;
+}
+
+.room-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+@media (max-width: 900px) {
+  .room-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+.player-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  background: black;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.player, .player iframe {
+  width: 100%;
+  height: 100%;
+}
+
+.player-placeholder {
+  color: #9a9db0;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.inline-form {
+  display: flex;
+  gap: 6px;
+}
+
+.inline-form input {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #2c2f3a;
+  background: #1f2128;
+  color: #eaeaf0;
+}
+
+.panel {
+  background: #1f2128;
+  border: 1px solid #2c2f3a;
+  border-radius: 10px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.panel h3 {
+  margin-top: 0;
+}
+
+.participant-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.participant {
+  padding: 8px 0;
+  border-bottom: 1px solid #2c2f3a;
+}
+
+.participant:last-child {
+  border-bottom: none;
+}
+
+.participant-name em {
+  color: #6c6f80;
+  font-style: normal;
+  font-size: 12px;
+}
+
+.role-badge {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.role-host {
+  background: #ff4d5e;
+  color: white;
+}
+
+.role-moderator {
+  background: #6ea8fe;
+  color: #0a1130;
+}
+
+.role-participant {
+  background: #2c2f3a;
+  color: #9a9db0;
+}
+
+.participant-actions {
+  margin-top: 4px;
+  display: flex;
+  gap: 10px;
+}
+
+.link-btn {
+  background: none;
+  border: none;
+  color: #6ea8fe;
+  cursor: pointer;
+  font-size: 12px;
+  padding: 0;
+}
+
+.link-btn.danger {
+  color: #ff6b6b;
+}
+
+.chat-panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.chat-messages {
+  max-height: 260px;
+  overflow-y: auto;
+  margin-bottom: 10px;
+  font-size: 13px;
+}
+
+.chat-line {
+  padding: 4px 0;
+}
+
+.chat-system {
+  padding: 4px 0;
+  color: #6c6f80;
+  font-style: italic;
+  font-size: 12px;
+}
